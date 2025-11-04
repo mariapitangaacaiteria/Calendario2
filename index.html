@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calendar-container">
+        <div class="calendar-header">
+            <div class="month-selector">
+                <span class="month-year" id="monthYear">Julho 2025</span>
+                <span class="dropdown-icon">▼</span>
+            </div>
+            <div class="navigation">
+                <button class="nav-btn" id="prevMonth">‹</button>
+                <button class="nav-btn" id="nextMonth">›</button>
+            </div>
+        </div>
+        <div class="separator"></div>
+        <div class="calendar-weekdays">
+            <div class="weekday">Dom</div>
+            <div class="weekday">Seg</div>
+            <div class="weekday">Ter</div>
+            <div class="weekday">Qua</div>
+            <div class="weekday">Qui</div>
+            <div class="weekday">Sex</div>
+            <div class="weekday">Sab</div>
+        </div>
+        <div class="calendar-grid" id="calendarGrid">
+            <!-- Os dias serão gerados pelo JavaScript -->
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
